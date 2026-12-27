@@ -1,0 +1,8 @@
+{
+  "name": "Remix Project Apex",
+  "description": "Free-roam 3D urban driving experience through Apex Metropolis with realistic physics, dynamic lighting, and procedural city architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
